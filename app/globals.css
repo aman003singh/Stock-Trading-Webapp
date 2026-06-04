@@ -79,7 +79,8 @@
 }
 
 .dark {
-  --background: oklch(0.129 0.042 264.695);
+
+  --background: oklch(12.985% 0.04254 265.146)
   --foreground: oklch(0.984 0.003 247.858);
   --card: oklch(0.208 0.042 265.755);
   --card-foreground: oklch(0.984 0.003 247.858);
@@ -111,6 +112,7 @@
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.551 0.027 264.364);
 }
+
 
 /* === CUSTOM COLOR THEME === */
 @theme {
@@ -447,17 +449,19 @@
 
 .tv-embed-widget-wrapper .tv-embed-widget-wrapper__body {
   background: #141414 !important;
-  background-color: #141414 !important;
+  background-color: #14141400 !important;
 }
 
 .tradingview-widget-container iframe {
   background-color: #141414 !important;
+   
+  
   width: 100% !important;
 }
 
 .custom-chart.tradingview-widget-container iframe {
-  border: 1px solid #30333A;
-  border-radius: 8px !important;
+  border: 0.5px solid rgba(48, 51, 58);
+  border-radius: 13px !important;
   overflow: hidden !important;
 }
 
@@ -467,8 +471,9 @@
   scrollbar-color: transparent transparent;
 }
 
+
 .scrollbar-hide-default::-webkit-scrollbar {
-  width: 8px;
+  width: 4px;
 }
 
 .scrollbar-hide-default::-webkit-scrollbar-track {
