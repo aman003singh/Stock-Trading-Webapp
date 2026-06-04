@@ -5,4 +5,5 @@ INJEST
 NEXT JS
 RABIT CODE
 SHAD CN (for UI like chakra)
+Tradingview Widgets
 

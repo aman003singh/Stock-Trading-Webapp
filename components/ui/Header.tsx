@@ -10,17 +10,17 @@ const Header = () => {
       <div className=" container header-wrapper">
         <Link href="/">
           <Image
-            src="/assets/icons/logo.svg"
+            src="/assets/icons/LeapStocks.png"
             alt="LeapStocks Logo"
-            height={8}
-            width={32}
-            className="h-8 w-auto cursor-pointer"
+            width={140}
+            height={40}
+            className=" cursor-pointer"
           />
         </Link>
         <nav className="hidden sm:block">
-          <NavItems />
+          <NavItems/>
         </nav>
-        <UserDropdown />
+        <UserDropdown/>
       </div>
     </header>
   );
