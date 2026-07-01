@@ -14,7 +14,7 @@ import { useRouter } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import { LogOut } from "lucide-react";
 import NavItems from "@/components/ui/NavItems";
-// import {signOut} from "@/lib/actions/auth.actions";
+import {signOut} from "@/lib/actions/auth.actions";
 
 const UserDropdown = () => {
   const router = useRouter();
@@ -37,7 +37,7 @@ const UserDropdown = () => {
           </Avatar>
 
           <div className="hidden md:flex flex-col items-start">
-            <span className="font-medium text-sm text-gray-300 font-sans">
+            <span className="font-semibold text-sm text-gray-700 font-normal">
               {user.name}
             </span>
           </div>
@@ -48,8 +48,8 @@ const UserDropdown = () => {
         className="
   flex-col relative 
   items-center gap-13 w-auto p-4
-  backdrop-blur-xs bg-black/30 
-  rounded-lg border border-gray-800 
+  backdrop-blur-xs bg-black/60 
+  rounded-lg border-gray-800 
 "
       >
         <DropdownMenuGroup>
@@ -58,17 +58,17 @@ const UserDropdown = () => {
               <AvatarImage src="https://aman003singh.github.io/portfolio/aman.webp" />
             </Avatar>
             <div className="flex-col w-auto ">
-              <span className="flex flex-col text-sm font-medium text-gray-300">
+              <span className="flex flex-col text-md font-bold text-gray-200">
                 {user.name}
               </span>
-              <span className="flex flex-col text-sm  text-gray-500">
+              <span className="flex flex-col text-sm  text-gray-300">
                 {user.email}
               </span>
             </div>
           </div>
         </DropdownMenuGroup>
 
-        <DropdownMenuSeparator className="hidden sm:block bg-gray-600" />
+        <DropdownMenuSeparator className="hidden sm:block bg-gray-500" />
 
         <nav className="sm:hidden ">
           <NavItems />
@@ -84,9 +84,9 @@ const UserDropdown = () => {
           onClick={handleSignOut}
           className="text-gray-100 text-md font-medium focus:bg-transparent focus:text-yellow-500 transition-colors cursor-pointer "
         >
-          <LogOut className=" h-auto w-auto sm:block text-red-800  " />
+          <LogOut className=" h-auto w-auto sm:block text-red-600     " />
 
-          <span className="text-red-800  ">Log Out</span>
+          <span className="text-red-600 font-bold  ">Log Out</span>
         </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>

@@ -13,13 +13,13 @@ const NavItems = () => {
   };
 
   return (
-    <ul className="flex flex-col sm:flex-row p-2 gap-3 sm:gap-10 font-medium">
+    <ul className="flex flex-col sm:flex-row p-2 gap-3 sm:gap-20 font-normal">
       {NAV_ITEMS.map(({ href, label }) => (
         <li key={href}>
           <Link
             href={href}
-            className={`text-sm hover:text-gray-400 transition-colors ${
-              isActive(href) ? "text-indigo-400" : ""
+            className={`text-sm hover:text-gray-600 transition-colors ${
+              isActive(href) ? "text-black font-semibold " : " text-white "
             }` }
           >
             {label}
