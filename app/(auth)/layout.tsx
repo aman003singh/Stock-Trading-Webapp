@@ -2,6 +2,8 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 
+
+
 const layout = ({ children }: { children: React.ReactNode }) => {
   return (
     <main className="aut-layout">

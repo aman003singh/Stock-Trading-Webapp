@@ -1,3 +1,5 @@
+import type { Control, FieldError, Path, RegisterOptions, UseFormRegister } from "react-hook-form";
+
 declare global {
     type SignInFormData = {
         email: string;

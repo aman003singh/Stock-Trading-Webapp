@@ -4,10 +4,10 @@ import { useForm } from 'react-hook-form';
 import { Button } from '@/components/ui/button';
 import InputField from '@/components/ui/forms/InputField';
 import FooterLink from '@/components/ui/forms/FooterLink';
-// import {signInWithEmail, signUpWithEmail} from "@/lib/actions/auth.actions";
-// import {toast} from "sonner";
-// import {signInEmail} from "better-auth/api";
+import {signInWithEmail, signUpWithEmail} from "@/lib/actions/auth.actions";
+import {toast} from "sonner";
 import {useRouter} from "next/navigation";
+
 
 const SignIn = () => {
     const router = useRouter()
@@ -25,7 +25,7 @@ const SignIn = () => {
 
     const onSubmit = async (data: SignInFormData) => {
         try {
-            // const result = await signInWithEmail(data);
+            const result = await signInWithEmail(data);
             if(result.success) router.push('/');
         } catch (e) {
             console.error(e);

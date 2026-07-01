@@ -38,7 +38,7 @@ export const CONDITION_OPTIONS = [
 
 // TradingView Charts
 export const MARKET_OVERVIEW_WIDGET_CONFIG = {
-  colorTheme: "dark",
+  colorTheme: "light",
   dateRange: "12M",
   locale: "en",
   width: "100%",
@@ -68,12 +68,12 @@ export const MARKET_OVERVIEW_WIDGET_CONFIG = {
 
 
 export const HEATMAP_WIDGET_CONFIG = {
-  colorTheme: "dark",
+  colorTheme: "light",
   locale: "en",
   width: "100%",
   height: 600,
   isTransparent: true,
-  exchanges: ["NYSE", "NASDAQ"], // ✅ required
+  exchanges: ["NYSE", "NASDAQ" ], // ✅ required
   grouping: "sector",
   blockSize: "market_cap_basic",
   blockColor: "change",
@@ -89,7 +89,7 @@ export const HEATMAP_WIDGET_CONFIG = {
 export const TOP_STORIES_WIDGET_CONFIG = {
   displayMode: "regular",
   feedMode: "market",
-  colorTheme: "dark",
+  colorTheme: "light",
   isTransparent: true,
   locale: "en",
   market: "stock",
@@ -105,7 +105,8 @@ export const MARKET_DATA_WIDGET_CONFIG = {
   showSymbolLogo: true,
   colorTheme: "dark",
   isTransparent: false,
-  backgroundColor: "#0F0F0F",
+  // backgroundColor: "#0F0F0F",
+  colorTheme:"light",
   symbolsGroups: [
     {
       name: "Financial",
